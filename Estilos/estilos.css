@@ -1,0 +1,519 @@
+@font-face {
+    font-family: 'desert dreams';
+    src: url('../Fuentes/DesertDreamsRegular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #D9A066;
+    font-family: 'desert dreams', sans-serif;
+}
+
+.menu-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d1904;
+    color: #f9f8f7;
+    position: sticky;
+    padding: 10px 40px;
+    font-family: helvetica, sans-serif;
+    font-size: 16px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu-botones {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    font-size: 22px;
+}
+
+.menu-botones a {
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.3s;
+}
+
+.menu-botones a:hover,
+.menu-botones a.active {
+    color: #D9A066; 
+    text-decoration: underline;
+}
+
+.logo-pagina img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+.contenedor-audio,
+.contenedor-audio-2,
+.contenedor-audio-3,
+.contenedor-audio-4 {
+    width: fit-content;
+    color: #2e2e2e;
+    font-size: 20px;
+    margin: 2% 10% 2px auto;
+    font-family: 'desert dreams', sans-serif;
+    font-style: italic;
+    text-align: right;
+}
+
+.contenedor-audio audio,
+.contenedor-audio-2 audio,
+.contenedor-audio-3 audio,
+.contenedor-audio-4 audio {
+    width: 250px;
+    display: block;
+    margin-top: 5px;
+}
+
+h1 {
+    font-family: 'desert dreams', sans-serif;
+    text-align: left;
+    margin: 40px 10%;
+    color: #020100;
+    font-size: clamp(28px, 5vw, 55px);
+    line-height: 1.2;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: 'desert dreams', sans-serif;
+    text-align: left;
+    margin: 40px 10% 20px 10%;
+    color: #020100;
+    font-size: clamp(24px, 4vw, 42px);
+}
+
+.contenedor-enfrentado,
+.contenedor-enfrentado-1,
+.contenedor-enfrentado-2,
+.contenedor-enfrentado-4,
+.contenedor-enfrentado-5,
+.contenedor-enfrentado-6,
+.contenedor-enfrentado-21,
+.contenedor-enfrentado-22,
+.contenedor-enfrentado-23,
+.contenedor-enfrentado-31,
+.contenedor-enfrentado-32,
+.contenedor-enfrentado-33,
+.contenedor-enfrentado-34 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin: 20px 10%;
+    width: 80%;
+}
+
+.marco-texto {
+    background-color: #D9A066;
+    padding: 0px;
+}
+
+.texto-1, .texto-3, .texto-4,
+.texto-12, .texto-13, .texto-22, .texto-23, .texto-24,
+.texto-32, .texto-33, .texto-34, .texto-35 {
+    font-family: helvetica, sans-serif;
+    text-align: justify;
+    color: #1a1a1a; 
+    font-size: 18px;
+    line-height: 1.6;
+    flex: 1; 
+    border-right: 5px solid #CC8033;
+    padding-right: 40px;
+}
+
+.texto-1 {
+    border-right: none;
+    padding-right: 0;
+}
+
+.texto-2, .texto-11, .texto-21, .texto-31, .texto-14, .texto-36 {
+    font-family: helvetica, sans-serif;
+    text-align: justify;
+    color: #1a1a1a;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 80%;
+    margin: 20px 10% 40px 10%;
+}
+
+.Imagen-1, .Imagen-11, .Imagen-21, .Imagen-31 {
+    display: block;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 1100px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.Imagen-2, .Imagen-3, .Imagen-12, .Imagen-13,
+.Imagen-22, .Imagen-23, .Imagen-24, .Imagen-32, .Imagen-33, .Imagen-34, .Imagen-35 {
+    display: block;
+    width: 400px;
+    max-width: 45%;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.video-1, .video-2, .video-3 {
+    display: block;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+}
+
+.marco-pie {
+    background-color: #2d1904;
+    color: #f9f8f7;
+    text-align: center;
+    padding: 30px;
+    font-family: helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 60px;
+    width: 100%;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    .menu-navegacion {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        max-width: 100%;
+        padding: 12px;
+    }
+
+    .logo-pagina {
+        width: 100%;
+        text-align: center;
+    }
+
+    .logo-pagina img {
+        display: block;
+        width: 80px;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .menu-botones {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px 14px;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .menu-botones a {
+        display: inline-block;
+        max-width: 100%;
+        padding: 6px 2px;
+        font-size: 15px;
+        overflow-wrap: anywhere;
+        text-align: center;
+    }
+
+    .contenedor-audio,
+    .contenedor-audio-2,
+    .contenedor-audio-3,
+    .contenedor-audio-4 {
+        width: 92%;
+        max-width: 100%;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    audio {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        margin: 8px auto;
+    }
+
+    .contenedor-enfrentado,
+    .contenedor-enfrentado-1,
+    .contenedor-enfrentado-2,
+    .contenedor-enfrentado-4,
+    .contenedor-enfrentado-5,
+    .contenedor-enfrentado-6,
+    .contenedor-enfrentado-21,
+    .contenedor-enfrentado-22,
+    .contenedor-enfrentado-23,
+    .contenedor-enfrentado-31,
+    .contenedor-enfrentado-32,
+    .contenedor-enfrentado-33,
+    .contenedor-enfrentado-34 {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        width: 92%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 20px auto;
+    }
+
+    .texto-1,
+    .texto-2,
+    .texto-3,
+    .texto-4,
+    .texto-11,
+    .texto-12,
+    .texto-13,
+    .texto-14,
+    .texto-21,
+    .texto-22,
+    .texto-23,
+    .texto-24,
+    .texto-31,
+    .texto-32,
+    .texto-33,
+    .texto-34,
+    .texto-35,
+    .texto-36 {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 8px 0;
+        padding: 0 0 0 12px;
+        border-right: none;
+        border-left: 4px solid #CC8033;
+        font-size: 16px;
+        line-height: 1.65;
+        text-align: left;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        max-width: 92%;
+        margin: 22px auto 14px;
+        line-height: 1.25;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    h1 {
+        width: 92%;
+        font-size: clamp(26px, 5.5vw, 36px);
+    }
+
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-size: clamp(22px, 4.5vw, 30px);
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .Imagen-1,
+    .Imagen-11,
+    .Imagen-21,
+    .Imagen-31,
+    .Imagen-2,
+    .Imagen-3,
+    .Imagen-12,
+    .Imagen-13,
+    .Imagen-22,
+    .Imagen-23,
+    .Imagen-24,
+    .Imagen-32,
+    .Imagen-33,
+    .Imagen-34,
+    .Imagen-35 {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 10px auto;
+        object-fit: contain;
+    }
+
+    video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 12px auto;
+    }
+
+    .marco-pie {
+        width: 100%;
+        max-width: 100%;
+        margin-top: 30px;
+        padding: 20px 14px;
+        font-size: 14px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .menu-navegacion {
+        padding: 10px 8px;
+        gap: 8px;
+    }
+
+    .menu-botones {
+        gap: 6px 10px;
+    }
+
+    .menu-botones a {
+        font-size: 14px;
+    }
+
+    .texto-1,
+    .texto-2,
+    .texto-3,
+    .texto-4,
+    .texto-11,
+    .texto-12,
+    .texto-13,
+    .texto-14,
+    .texto-21,
+    .texto-22,
+    .texto-23,
+    .texto-24,
+    .texto-31,
+    .texto-32,
+    .texto-33,
+    .texto-34,
+    .texto-35,
+    .texto-36 {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .contenedor-enfrentado,
+    .contenedor-enfrentado-1,
+    .contenedor-enfrentado-2,
+    .contenedor-enfrentado-4,
+    .contenedor-enfrentado-5,
+    .contenedor-enfrentado-6,
+    .contenedor-enfrentado-21,
+    .contenedor-enfrentado-22,
+    .contenedor-enfrentado-23,
+    .contenedor-enfrentado-31,
+    .contenedor-enfrentado-32,
+    .contenedor-enfrentado-33,
+    .contenedor-enfrentado-34 {
+        width: 94%;
+        margin: 14px auto;
+    }
+}
+
+/* Menu desplegable */
+
+.menu-desplegable {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #2d1904;
+    min-width: 190px;
+    z-index: 1001;
+}
+
+.submenu a {
+    display: block;
+    padding: 12px 15px;
+    color: antiquewhite;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background-color: #493016;
+    color: #D9A066;
+}
+
+/* Estilos del carrusel */
+
+.carrusel {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.botones-carrusel button {
+    background-color: #2d1904;
+    color: antiquewhite;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.botones-carrusel button:hover {
+    background-color: #493016;
+    color: #D9A066;
+}
+
+/* Mensaje de bienvenida */
+
+#mensaje-bienvenida {
+    text-align: center;
+    color: #2d1904;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px;
+}

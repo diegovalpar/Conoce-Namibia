@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conoce Namibia</title>
+    <link rel="stylesheet" href="Estilos/estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <div class="logo-pagina">
+                <img src="Imágenes/Logo.png" alt="Logo de Conoce Namibia: Silueta de un antílope con texto">
+            </div>
+            <div class="menu-botones">
+                <a href="index.html">Inicio</a>
+                <a href="festividades.html" class="active">Festividades</a>
+                <a href="gastronomia.html">Gastronomía</a>
+                <a href="paisajes.html">Tesoros Naturales</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <p id="mensaje-bienvenida"></p>
+        <div class="contenedor-audio">
+            <p>Escuchar narración</p>
+            <audio controls src="Audios/audio 1.mp3"></audio>
+        </div>
+
+        <div class="contenedor-enfrentado"> 
+            <div class="marco-titulo">
+                <h1>Namibia: magia oculta entre la arena</h1>
+            </div>
+            <div class="marco-texto texto-1">
+                <p>Un recorrido por uno de los destinos más llamativos de África, en los que sus imponentes paisajes desérticos se mezclan con la cultura ancestral de los primeros humanos.</p>
+            </div>
+        </div>
+
+        <!-- Carrusel de imagenes -->
+
+<div class="carrusel">
+
+    <img id="imagen-carrusel" class="Imagen-1"
+    src="Imágenes/Principal.jpg"
+    alt="Iglesia luterana Christuskirche en Windhoek">
+
+    <div class="botones-carrusel">
+        <button id="anterior">Anterior</button>
+        <button id="siguiente">Siguiente</button>
+    </div>
+
+</div>
+
+        <section>
+            <h2>Cultura ancestral, tesoro de la humanidad</h2>
+            <div class="marco-texto texto-2">
+                <p>Una de las posesiones más valiosas de la humanidad se encuentra en Namibia, ya que alberga varias tribus milenarias que aún conservan las tradiciones, creencias y costumbres de los ancestros del humano moderno.</p>
+            </div>
+            
+            <h3>Los Himba: El pueblo rojo de Namibia</h3>
+            <div class="contenedor-enfrentado-1">
+                <div class="marco-texto texto-3">
+                    <p>La tribu Himba es una tribu ancestral, y posiblemente la más famosa de Namibia debido a su resistencia a la modernización y sus costumbres estéticas únicas. Son una tribu semi nómada dedicada a la ganadería que habitan en chozas hechas con barro y estiércol. Uno de los detalles culturales más llamativos es la rutina de estética de las mujeres Himba, pues cubren su piel y cabello con una mezcla de arcilla roja y grasa animal llamada otjize que les da un característico tono rojizo y que les sirve para protegerse del sol y de los insectos. Un dato curioso sobre esta cultura es que sus miembros pasan toda su vida sin bañarse con agua, en cambio, sus baños constan de una sesión de vapor de plantas aromáticas, lo que evita los malos olores corporales y para asear sus manos utilizan grasa de vaca en vez de agua y jabón.</p>
+                    <p>Los viajeros tienen la posibilidad de visitar una aldea Himba, a través de guías locales, preferiblemente si son miembros de la misma comunidad o personas con vínculos estrechos con la aldea, de esta manera se garantiza que la visita sea consensuada con los líderes de la comunidad y que parte de las ganancias económicas lleguen a beneficiar a la aldea.</p>
+                </div>
+                <img class="Imagen-2" src="Imágenes/Mujer Himba.jpg" alt="Mujer de la tribu Himba con peinado tradicional y piel cubierta de otjize rojo">
+            </div>
+
+            <div class="contenedor-enfrentado-2">
+                <div class="marco-texto texto-4">
+                    <p>Muchos creadores de contenido se han aventurado a visitar y documentar sus experiencias con el pueblo Himba, demostrando la hospitalidad de su gente y la riqueza cultural de esta tribu. Este video tomado del canal de YouTube del creador de contenido Araya Vlogs, muestra un poco de las costumbres y tradiciones del pueblo Himba.</p>
+                    <video class="video-1" src="videos/video 1.mp4" controls></video>
+                </div>
+                <img class="Imagen-3" src="Imágenes/aldea.jpg" alt="Chozas tradicionales de barro y paja en una aldea Himba de Namibia">
+            </div>
+        </section>
+    </main>
+  
+    <footer class="marco-pie">
+        <p>&copy; 2026 Conoce Namibia. Todos los derechos reservados.</p>
+    </footer>
+
+<script src="JavaScript/script.js"></script>
+
+</body>
+</html>
